@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/*.json
+data/*.corrupt
+data/*.tmp
+!data/.gitkeep
+.DS_Store
